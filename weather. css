@@ -1,0 +1,35 @@
+body{
+   background:
+linear-gradient(135deg, #2193b0,#6dd5ed);
+font-family:Arial;
+text-align:center;
+padding:40px 10px;
+color:white;
+}
+. card{
+background:white;
+color:#17658b;
+max-width:300px;
+margin:auto;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 20px #246080;
+}
+input{
+padding:12px;
+width:85%;
+border:1px soild #aaa;
+border-radius:8px;
+}
+button{
+padding:12px 25px;
+background: #2193b0;
+color:white;
+border:0;
+border-radius:8px;
+margin:12px;
+cursor:pointer;
+}
+#icon{
+font-size:50px;
+}
