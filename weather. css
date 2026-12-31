@@ -6,7 +6,7 @@ text-align:center;
 padding:40px 10px;
 color:white;
 }
-. card{
+.card{
 background:white;
 color:#17658b;
 max-width:300px;
